@@ -8,37 +8,27 @@ A modern and responsive carpentry and interior design website built using React.
 
 📁 GitHub Repository
 
- [View Source Code] 
  https://github.com/PoojaMandal19/woodcraft-interiors-website.git
 
 ✨ Features
 
-Modern and responsive UI
-
-Explore carpentry services
-
-View woodworking projects
-
-About section
-
-Contact section
-
-User-friendly interface
+-Modern and responsive UI
+-Explore carpentry services
+-View woodworking projects
+-About section
+-Contact section
+-User-friendly interface
 
 🛠️ Technologies Used
 
-React.js
-
-HTML5
-
-CSS3
-
-JavaScript
+-React.js
+-HTML5
+-CSS3
+-JavaScript
 
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
