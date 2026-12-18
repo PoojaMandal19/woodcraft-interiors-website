@@ -13,17 +13,25 @@ A modern and responsive carpentry and interior design website built using React.
 ✨ Features
 
 -Modern and responsive UI
+
 -Explore carpentry services
+
 -View woodworking projects
+
 -About section
+
 -Contact section
+
 -User-friendly interface
 
 🛠️ Technologies Used
 
 -React.js
+
 -HTML5
+
 -CSS3
+
 -JavaScript
 
 # React + Vite
