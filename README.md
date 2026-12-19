@@ -8,7 +8,7 @@ A modern and responsive carpentry and interior design website built using React.
 
 📁 GitHub Repository
 
-🔗 Add your GitHub repository link here.
+https://github.com/PoojaMandal19/woodcraft-interiors-website.git
 
 ✨ Features
 
